@@ -83,6 +83,23 @@ cd bd-dev-skills
 ```
 ইনস্টলের পর Claude Code রিস্টার্ট করুন।
 
+### স্কিলসমূহ
+
+| স্কিল | কী কাজে লাগে |
+|---|---|
+| bangla-localization | `bn` লোকেলের জন্য অঙ্ক, তারিখ ও টাকার বিন্যাস এবং Flutter ও ওয়েবের ফন্ট |
+| bangla-text-handling | ইউনিকোড, গ্রাফিম ক্লাস্টার, বিজয়ের পুরোনো এনকোডিংয়ের লেখা, খোঁজ ও সাজানো |
+| bd-phone-validation | `+880` / `01XXXXXXXXX` ফরম্যাটের ফোন নম্বর যাচাই এবং OTP ব্যবহারের নিয়ম |
+| bd-nid-validation | NID নম্বরের ফরম্যাট যাচাই এবং গোপনীয়তা রক্ষার নিয়ম |
+| bkash-integration | bKash-এর টোকেনভিত্তিক চেকআউটের ধাপ ও নিরাপত্তা |
+| nagad-integration | Nagad পেমেন্টের ধাপ, কী ব্যবস্থাপনা ও যাচাই |
+| sslcommerz-integration | SSLCOMMERZ-এর সেশন, IPN ও পেমেন্ট যাচাই |
+| bd-address-data | বিভাগ, জেলা ও উপজেলার তথ্যের কাঠামো এবং ঠিকানা ফর্ম ব্যবহারের অভিজ্ঞতা |
+| flutter-bd-app-starter | Flutter অ্যাপের কাঠামো ও করণীয়ের তালিকা |
+| bd-app-security | অ্যাপ সুরক্ষার জন্য করণীয়ের তালিকা |
+| play-store-release-bd | Google Play-তে অ্যাপ প্রকাশের করণীয় তালিকা |
+| bangla-docs-writer | বাংলায় ও দুই ভাষায় ডকুমেন্টেশন লেখা |
+
 ### ব্যবহার
 Claude Code এ গিয়ে লিখুন:
 - `/bn-localize` - প্রজেক্টে বাংলা ভাষা যোগ করতে
