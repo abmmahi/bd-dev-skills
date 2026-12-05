@@ -2,7 +2,7 @@
 
 **A Claude Code skill pack for Bangladeshi developers** - Bangla localization, bKash / Nagad / SSLCOMMERZ payment guides, phone and NID handling, Flutter starter, Play Store release checklist, and defensive security review.
 
-**12 skills · 6 slash commands · MIT license · Bangla + English**
+**13 skills · 6 slash commands · MIT license · Bangla + English**
 
 [বাংলা পড়ুন](#বাংলা)
 
@@ -32,6 +32,7 @@ Restart Claude Code after installing.
 | Skill | What it helps with |
 |---|---|
 | bangla-localization | bn locale, digits, dates, taka, fonts (Flutter/web) |
+| nextjs-bangla-localization | Next.js/React translations, Bangla fonts, digits and date formatting |
 | bangla-text-handling | Unicode, grapheme clusters, Bijoy legacy text, search, sorting |
 | bd-phone-validation | +880 / 01XXXXXXXXX validation, OTP rules |
 | bd-nid-validation | NID format check + privacy rules |
@@ -70,7 +71,7 @@ MIT
 
 ## বাংলা
 
-**bd-dev-skills** হলো বাংলাদেশি ডেভেলপারদের জন্য একটি Claude Code skill pack। এতে আছে 12 টি skill এবং 6 টি slash command।
+**bd-dev-skills** হলো বাংলাদেশি ডেভেলপারদের জন্য একটি Claude Code skill pack। এতে আছে 13 টি skill এবং 6 টি slash command।
 
 ### কেন?
 সাধারণ AI টুল বাংলা ডিজিট, বাংলা ফন্ট, `01XXXXXXXXX` ফোন নম্বর, বিকাশ/নগদ/SSLCOMMERZ পেমেন্ট, টাকার ফরম্যাট - এগুলো ঠিকভাবে বোঝে না। এই pack Claude Code কে সেগুলো শেখায়।
